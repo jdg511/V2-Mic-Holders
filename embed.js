@@ -210,7 +210,7 @@ const HTML = `<div class="iav2" id="iav2">
       <h2 data-rv style="--i:1">Same Idea, <em>Redrawn Around the Mic</em></h2>
     </div>
     <div class="then-grid">
-      <figure class="render" data-rv><img id="iav2-v1ortf" src="${ASSETS}stills/v1-vs-v2-ortf.webp" width="1200" height="900" alt="The old ORTF holder next to the V2 ORTF holder, drawn at the same scale" loading="lazy"><figcaption>Old and New ORTF &middot; Same Scale</figcaption></figure>
+      <figure class="render" data-rv><img id="iav2-v1ortf" src="${ASSETS}stills/v1-ortf-vs-v2-ortf.webp" width="1200" height="900" alt="The V1 ORTF holder next to the V2 ORTF holder, drawn at the same scale" loading="lazy"><figcaption>V1 and V2 ORTF &middot; Same Scale</figcaption></figure>
       <figure class="render" data-rv style="--i:1"><img id="iav2-v1v2" src="${ASSETS}stills/v1-vs-v2.webp" width="1200" height="900" alt="The V1 block next to the V2 X/Y holder, drawn at the same scale" loading="lazy"><figcaption>V1 and V2 X/Y &middot; Same Scale</figcaption></figure>
     </div>
     <ul class="changes">
@@ -282,7 +282,7 @@ function describe(redraw) {
   img.src = posterFor(stage || failed ? cur.view : 'schematic');
   img.alt = `${P.name} V2 mic holder, ${cur.view === 'schematic' && !failed ? 'drawn as a gold line schematic' : FIN[cur.f].toLowerCase()}`;
 }
-$('iav2-v1ortf').src = ASSETS + 'stills/v1-vs-v2-ortf.webp';
+$('iav2-v1ortf').src = ASSETS + 'stills/v1-ortf-vs-v2-ortf.webp';
 $('iav2-v1v2').src = ASSETS + 'stills/v1-vs-v2.webp';
 $('iav2-cards').innerHTML = Object.entries(PATTERNS).map(([k, P], i) => `
   <article class="card" data-rv style="--i:${i}">
